@@ -2,25 +2,41 @@
 <title>Rakat Counter Privacy</title><link rel="stylesheet" href="style.css"></head><body><main>
 <nav><a href="./">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
 <h1>Rakat Counter — Privacy Policy</h1>
-<p><i>Last updated: 14 October 2026</i></p>
+<p><i>Last updated: 14 November 2026</i></p>
 <p>Rakat Counter is built to keep your data on your own devices.</p>
 <h2>What the app uses</h2>
 <table>
 <tr><th>Data</th><th>Why</th><th>Where it goes</th></tr>
-<tr><td><b>Motion sensors</b> (accelerometer, gyroscope, barometer)</td><td>To recognize prayer positions and count rak'ahs</td><td>Processed on the device in real time. Never stored as raw data and never sent anywhere.</td></tr>
+<tr><td><b>Motion sensors</b> (accelerometer, gyroscope, barometer)</td><td>To recognize prayer positions and count rak'ahs</td><td>Processed on the device in real time. Not stored and not sent anywhere, <b>unless you turn on “Help improve counting”</b> (below).</td></tr>
 <tr><td><b>Location</b> (approximate)</td><td>To calculate prayer times for where you are</td><td>Your coordinates, rounded to about 1 km, are sent to the prayer-times service (<a href="https://ummahapi.com">UmmahAPI</a>) to get the timetable. Nothing else is sent with them.</td></tr>
 <tr><td><b>Profiles, settings, calibrations, prayer history</b></td><td>So the app works the way you set it up</td><td>Stored on your device. If you use a paired watch, it is copied between your phone and watch over Apple's WatchConnectivity or Google's Wear OS Data Layer.</td></tr>
 </table>
+<h2>“Help improve counting” (optional, off by default)</h2>
+<p>If you turn this on in Settings, then after each prayer counted with the phone in a pocket the app sends to the developer's research server:</p>
+<ul>
+<li>the phone's motion during that prayer (orientation, movement and air pressure, about 25 readings a second), with times counted from the start of the prayer;</li>
+<li>the number of rak'ahs in the unit, which pocket was used, what the app counted, your corrections, and your answer to “Was the count right?” (if you answer);</li>
+<li>your calibration for that pocket (the angles measured during calibration);</li>
+<li>the phone model, operating system version and app version;</li>
+<li>a random number created on your phone, so your recordings can be deleted together.</li>
+</ul>
+<p>It does <b>not</b> send your name, profile name, location, the date or time of day of the prayer, which prayer it was, or anything else from the app. The server does not keep IP addresses.</p>
+<p><b>Why:</b> to measure and improve how accurately the app counts, especially in situations that are hard to test, such as different ways of holding a posture or carrying the phone.</p>
+<p><b>Your consent:</b> because these recordings come from your prayers, they relate to your religious practice. They are only collected with your explicit consent (the switch and the confirmation in Settings), and you can withdraw it at any time by turning the switch off. Recordings not yet sent are then discarded.</p>
+<p><b>Deleting:</b> Settings → “Delete my shared data” deletes everything sent from that phone, immediately. You can also ask us to delete it through the contact below.</p>
+<p><b>Where and how long:</b> stored on a server in Germany operated by the developer, encrypted in transit (HTTPS), with an encrypted backup. Kept for as long as it is useful for improving the counting, at most 5 years. It is not sold, not used for advertising, and not shared with anyone. Results based on it (for example accuracy figures) contain no individual recordings.</p>
+
 <h2>What the app does not do</h2>
 <ul>
 <li>No account, no sign-in.</li>
 <li>No analytics, advertising or tracking SDKs.</li>
 <li>No data is sold or shared with anyone.</li>
-<li>Motion data is never uploaded.</li>
+<li>Motion data is never uploaded unless you turn on “Help improve counting”.</li>
 </ul>
 <h2>Your choices</h2>
 <ul>
 <li>You can enter a city instead of granting location access.</li>
+<li>“Help improve counting” is off unless you turn it on, and you can turn it off and delete what was shared.</li>
 <li>On Android, the notification permission only lets the app show that a prayer is being counted.</li>
 <li>Deleting a profile deletes its settings, calibration and history.</li>
 <li>Deleting the app deletes all of its data from that device.</li>
